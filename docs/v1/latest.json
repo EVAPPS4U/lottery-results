@@ -5,11 +5,33 @@
   "url": "https://data.ny.gov/",
   "note": "Unofficial copy for ticket checking. Always verify with the official lottery."
  },
- "newest_draw": "2026-12-13",
+ "newest_draw": "2026-12-14",
  "games": {
   "powerball": {
    "name": "Powerball",
    "draws": [
+    {
+     "date": "2026-12-14",
+     "numbers": [
+      1,
+      2,
+      49,
+      55,
+      56
+     ],
+     "bonus": 11,
+     "multiplier": 2,
+     "double_play": {
+      "numbers": [
+       32,
+       33,
+       44,
+       59,
+       67
+      ],
+      "bonus": 17
+     }
+    },
     {
      "date": "2026-12-12",
      "numbers": [
@@ -647,28 +669,6 @@
       ],
       "bonus": 1
      }
-    },
-    {
-     "date": "2026-10-05",
-     "numbers": [
-      16,
-      23,
-      32,
-      36,
-      54
-     ],
-     "bonus": 9,
-     "multiplier": 2,
-     "double_play": {
-      "numbers": [
-       7,
-       22,
-       29,
-       35,
-       51
-      ],
-      "bonus": 20
-     }
     }
    ]
   },
@@ -1011,6 +1011,17 @@
    "name": "Millionaire for Life",
    "draws": [
     {
+     "date": "2026-12-14",
+     "numbers": [
+      8,
+      10,
+      32,
+      35,
+      39
+     ],
+     "bonus": 5
+    },
+    {
      "date": "2026-12-13",
      "numbers": [
       16,
@@ -1328,17 +1339,6 @@
       52
      ],
      "bonus": 3
-    },
-    {
-     "date": "2026-11-14",
-     "numbers": [
-      2,
-      10,
-      24,
-      29,
-      54
-     ],
-     "bonus": 1
     }
    ]
   }
