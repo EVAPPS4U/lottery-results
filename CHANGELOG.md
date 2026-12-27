@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- The failure issue @mentions `robodevguy`, so GitHub always notifies that
+  account (and emails it) even if it isn't watching the repo.
 - Feed builder (`feed/build.py`) that pulls Powerball, Mega Millions and
   Millionaire for Life winning numbers from NY Open Data, validates every draw
   against the game's matrix and draw days, and refuses to change or drop an

@@ -60,5 +60,7 @@ jobs:
               --title "Results feed update failed" \
               --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
-          The published files were left unchanged. Check the run log: a validation error means the source data looks wrong or changed a published draw."
+          The published files were left unchanged. Check the run log: a validation error means the source data looks wrong or changed a published draw.
+
+          @robodevguy"
           fi
